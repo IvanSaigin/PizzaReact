@@ -1,0 +1,44 @@
+.root {
+  position: relative;
+
+  &:hover {
+    .input {
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      width: 350px;
+    }
+  }
+}
+.icon {
+  width: 22px;
+  height: 22px;
+  opacity: 0.2;
+  position: absolute;
+  left: 12px;
+  top: 12px;
+}
+
+.input {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 12px 20px;
+  width: 300px;
+  border-radius: 10px;
+  font-size: 16px;
+  padding-left: 42px;
+  transition: all;
+  &:focus {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 350px;
+  }
+}
+
+.clouse {
+  width: 22px;
+  height: 22px;
+  opacity: 0.2;
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  &:hover {
+    opacity: 0.5;
+  }
+}
